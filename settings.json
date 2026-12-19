@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "DuoOnly98.aternos.me",
+    "ip": "BetrayerSMP.aternos.me:33877",
     "port": 53515,
     "version": "1.20.1",
     "try-creative": false
